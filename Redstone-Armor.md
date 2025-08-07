@@ -1,0 +1,1 @@
+Who knew that redstone was so strong? This armor has it all. Great knockback resistance, strength, and so much more!
